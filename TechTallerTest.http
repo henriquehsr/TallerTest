@@ -1,0 +1,6 @@
+@TechTallerTest_HostAddress = http://localhost:5176
+
+GET {{TechTallerTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
