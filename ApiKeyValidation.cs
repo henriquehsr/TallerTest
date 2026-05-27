@@ -1,6 +1,4 @@
-﻿using Microsoft.VisualBasic;
-
-namespace TechTallerTest
+﻿namespace TechTallerTest
 {
     public class ApiKeyValidation 
     {
